@@ -1,0 +1,11 @@
+kalliope-venv
+laptop
+
+input/*
+!input/dummy.txt
+
+output/*
+!output/dummy.txt
+
+key.json
+settings.json
